@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panduan Karier Industri Pertambangan Indonesia</title>
+<style>
+  :root {
+    --gold: #C9A227;
+    --gold-light: #E8C84A;
+    --gold-dark: #9B7A10;
+    --gold-pale: #F5E9C0;
+    --gray-900: #1A1A1A;
+    --gray-800: #2C2C2C;
+    --gray-700: #3D3D3D;
+    --gray-600: #5A5A5A;
+    --gray-500: #7A7A7A;
+    --gray-400: #9E9E9E;
+    --gray-300: #C4C4C4;
+    --gray-200: #E0E0E0;
+    --gray-100: #F2F2F0;
+    --gray-50: #F8F8F6;
+    --white: #FFFFFF;
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 16px;
+    --shadow-sm: 0 1px 4px rgba(0,0,0,0.08);
+    --shadow-md: 0 4px 16px rgba(0,0,0,0.12);
+    --shadow-lg: 0 8px 32px rgba(0,0,0,0.16);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--gray-100); color: var(--gray-800); line-height: 1.6; }
+  a { text-decoration: none; color: inherit; }
+
+  /* NAV */
+  nav {
+    background: var(--gray-900);
+    position: sticky; top: 0; z-index: 100;
+    border-bottom: 2px solid var(--gold);
+  }
+  .nav-inner {
+    max-width: 1200px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 1.5rem; height: 60px;
+  }
+  .nav-logo {
+    display: flex; align-items: center; gap: 10px;
+    font-weight: 700; font-size: 1.05rem; color: var(--gold);
+    letter-spacing: 0.01em;
+  }
+  .nav-logo span { color: var(--white); font-weight: 400; font-size: 0.85rem; display: block; }
+  .logo-icon { width: 36px; height: 36px; background: var(--gold); border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; }
+  .logo-icon svg { width: 20px; height: 20px; fill: var(--gray-900); }
+  .nav-links { display: flex; gap: 0; }
+  .nav-links a {
+    color: var(--gray-300); font-size: 0.88rem; padding: 0 1rem; height: 60px;
+    display: flex; align-items: center; border-bottom: 3px solid transparent;
+    transition: color 0.2s, border-color 0.2s; font-weight: 500;
+  }
+  .nav-links a:hover, .nav-links a.active { color: var(--gold); border-bottom-color: var(--gold); }
+  .hamburger { display: none; background: none; border: none; cursor: pointer; padding: 8px; }
+  .hamburger span { display: block; width: 22px; height: 2px; background: var(--gray-300); margin: 4px 0; transition: 0.3s; }
+
+  /* PAGES */
+  .page { display: none; }
+  .page.active { display: block; }
+
+  /* HERO */
+  .hero {
+    background: linear-gradient(160deg, var(--gray-900) 0%, var(--gray-800) 60%, #2a2400 100%);
+    padding: 5rem 1.5rem 4rem; text-align: center; position: relative; overflow: hidden;
+  }
+  .hero::before {
+    content: ''; position: absolute; inset: 0;
+    background: repeating-linear-gradient(45deg, transparent, transparent 40px, rgba(201,162,39,0.03) 40px, rgba(201,162,39,0.03) 80px);
+  }
+  .hero-badge {
+    display: inline-block; background: rgba(201,162,39,0.15); color: var(--gold-light);
+    border: 1px solid rgba(201,162,39,0.3); border-radius: 100px;
+    font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+    padding: 5px 16px; margin-bottom: 1.5rem;
+  }
+  .hero h1 {
+    font-size: clamp(1.8rem, 4vw, 3rem); font-weight: 700; color: var(--white);
+    line-height: 1.2; margin-bottom: 1rem; position: relative;
+  }
+  .hero h1 em { font-style: normal; color: var(--gold); }
+  .hero p { color: var(--gray-400); font-size: 1.05rem; max-width: 560px; margin: 0 auto 2.5rem; position: relative; }
+  .search-bar {
+    display: flex; max-width: 580px; margin: 0 auto 2rem;
+    background: var(--white); border-radius: var(--radius-md); overflow: hidden;
+    box-shadow: var(--shadow-lg); position: relative;
+  }
+  .search-bar input {
+    flex: 1; border: none; outline: none; padding: 1rem 1.25rem;
+    font-size: 0.95rem; color: var(--gray-800); background: transparent;
+  }
+  .search-bar input::placeholder { color: var(--gray-400); }
+  .search-bar button {
+    background: var(--gold); border: none; cursor: pointer;
+    padding: 0 1.5rem; color: var(--gray-900); font-weight: 700; font-size: 0.9rem;
+    transition: background 0.2s;
+  }
+  .search-bar button:hover { background: var(--gold-light); }
+  .hero-stats {
+    display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap;
+    position: relative;
+  }
+  .hero-stat { text-align: center; }
+  .hero-stat .num { font-size: 2rem; font-weight: 700; color: var(--gold); line-height: 1; }
+  .hero-stat .lbl { font-size: 0.78rem; color: var(--gray-400); text-transform: uppercase; letter-spacing: 0.06em; margin-top: 4px; }
+
+  /* SECTION */
+  .section { padding: 4rem 1.5rem; max-width: 1200px; margin: 0 auto; }
+  .section-header { margin-bottom: 2.5rem; }
+  .section-header h2 { font-size: 1.7rem; font-weight: 700; color: var(--gray-900); }
+  .section-header p { color: var(--gray-500); margin-top: 0.5rem; }
+  .eyebrow { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.5rem; }
+
+  /* COMMODITY STATS */
+  .commodity-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
+  .commodity-card {
+    background: var(--white); border-radius: var(--radius-md); padding: 1.25rem 1rem; text-align: center;
+    border: 1px solid var(--gray-200); cursor: pointer; transition: all 0.2s;
+  }
+  .commodity-card:hover { border-color: var(--gold); box-shadow: var(--shadow-sm); transform: translateY(-2px); }
+  .commodity-card .icon { font-size: 2rem; margin-bottom: 0.5rem; }
+  .commodity-card .name { font-size: 0.85rem; font-weight: 600; color: var(--gray-800); }
+  .commodity-card .count { font-size: 0.75rem; color: var(--gray-500); margin-top: 2px; }
+  .commodity-card .bar { height: 3px; background: var(--gray-200); border-radius: 2px; margin-top: 0.75rem; overflow: hidden; }
+  .commodity-card .bar-fill { height: 100%; background: var(--gold); border-radius: 2px; }
+
+  /* JOB FIELDS */
+  .fields-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+  .field-card {
+    background: var(--white); border-radius: var(--radius-md); padding: 1.25rem;
+    border: 1px solid var(--gray-200); cursor: pointer; transition: all 0.2s;
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .field-card:hover { border-color: var(--gold); box-shadow: var(--shadow-md); }
+  .field-icon {
+    width: 44px; height: 44px; border-radius: var(--radius-sm);
+    background: var(--gold-pale); display: flex; align-items: center; justify-content: center;
+    font-size: 1.3rem;
+  }
+  .field-name { font-size: 0.9rem; font-weight: 600; color: var(--gray-800); }
+  .field-count { font-size: 0.78rem; color: var(--gray-500); }
+
+  /* COMPANY CARDS */
+  .companies-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
+  .company-card {
+    background: var(--white); border-radius: var(--radius-lg); border: 1px solid var(--gray-200);
+    overflow: hidden; transition: all 0.2s; cursor: pointer;
+  }
+  .company-card:hover { box-shadow: var(--shadow-md); border-color: var(--gold-light); transform: translateY(-2px); }
+  .company-header {
+    background: var(--gray-900); padding: 1.25rem 1.5rem;
+    display: flex; align-items: flex-start; gap: 12px;
+  }
+  .company-logo {
+    width: 48px; height: 48px; border-radius: var(--radius-sm);
+    background: var(--gold); display: flex; align-items: center; justify-content: center;
+    font-size: 1.1rem; font-weight: 700; color: var(--gray-900); flex-shrink: 0;
+  }
+  .company-title { flex: 1; }
+  .company-title h3 { font-size: 1rem; font-weight: 700; color: var(--white); margin-bottom: 2px; }
+  .company-title .loc { font-size: 0.8rem; color: var(--gray-400); display: flex; align-items: center; gap: 4px; }
+  .company-body { padding: 1.25rem 1.5rem; }
+  .company-desc { font-size: 0.85rem; color: var(--gray-600); margin-bottom: 1rem; line-height: 1.5; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 1rem; }
+  .tag {
+    font-size: 0.72rem; font-weight: 600; padding: 3px 10px; border-radius: 100px;
+    background: var(--gray-100); color: var(--gray-700); border: 1px solid var(--gray-200);
+  }
+  .tag.gold { background: var(--gold-pale); color: var(--gold-dark); border-color: rgba(201,162,39,0.3); }
+  .tag.dark { background: var(--gray-800); color: var(--gray-200); }
+  .company-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 1rem; }
+  .meta-item label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--gray-400); display: block; margin-bottom: 2px; }
+  .meta-item span { font-size: 0.82rem; font-weight: 500; color: var(--gray-800); }
+  .company-actions { display: flex; gap: 8px; border-top: 1px solid var(--gray-100); padding-top: 1rem; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 6px; border-radius: var(--radius-sm);
+    font-size: 0.8rem; font-weight: 600; padding: 7px 14px; cursor: pointer;
+    transition: all 0.2s; border: 1.5px solid transparent; text-decoration: none;
+  }
+  .btn-gold { background: var(--gold); color: var(--gray-900); }
+  .btn-gold:hover { background: var(--gold-light); }
+  .btn-outline { background: transparent; color: var(--gray-700); border-color: var(--gray-300); }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold-dark); }
+  .btn-sm { padding: 5px 10px; font-size: 0.75rem; }
+
+  /* FILTER BAR */
+  .filter-bar {
+    background: var(--white); border-bottom: 1px solid var(--gray-200);
+    padding: 1rem 1.5rem; margin-bottom: 2rem;
+  }
+  .filter-bar-inner { max-width: 1200px; margin: 0 auto; display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+  .filter-chip {
+    border: 1.5px solid var(--gray-200); background: var(--white); color: var(--gray-600);
+    border-radius: 100px; font-size: 0.82rem; font-weight: 500;
+    padding: 5px 16px; cursor: pointer; transition: all 0.2s;
+  }
+  .filter-chip:hover, .filter-chip.active { background: var(--gold-pale); border-color: var(--gold); color: var(--gold-dark); }
+  .filter-label { font-size: 0.8rem; color: var(--gray-500); font-weight: 600; white-space: nowrap; }
+
+  /* PROCESSING PAGE */
+  .process-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .process-card {
+    background: var(--white); border-radius: var(--radius-lg); padding: 2rem;
+    border: 1px solid var(--gray-200); position: relative; overflow: hidden;
+  }
+  .process-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: var(--gold); }
+  .process-card h3 { font-size: 1.1rem; font-weight: 700; color: var(--gray-900); margin-bottom: 0.5rem; }
+  .process-card p { font-size: 0.85rem; color: var(--gray-500); margin-bottom: 1.25rem; }
+  .process-sub { font-size: 0.78rem; font-weight: 600; color: var(--gray-600); margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 0.05em; }
+  .process-list { list-style: none; }
+  .process-list li { font-size: 0.85rem; color: var(--gray-700); padding: 5px 0; display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(--gray-100); }
+  .process-list li:last-child { border-bottom: none; }
+  .process-list li::before { content: '▸'; color: var(--gold); font-size: 0.7rem; }
+
+  /* MODAL / PROFILE */
+  .modal-overlay {
+    display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.6);
+    z-index: 200; align-items: flex-start; justify-content: center;
+    padding: 2rem 1rem; overflow-y: auto;
+  }
+  .modal-overlay.open { display: flex; }
+  .modal {
+    background: var(--white); border-radius: var(--radius-lg); max-width: 720px; width: 100%;
+    box-shadow: var(--shadow-lg); overflow: hidden; margin: auto;
+  }
+  .modal-hero { background: var(--gray-900); padding: 2rem; }
+  .modal-hero-top { display: flex; align-items: center; gap: 16px; margin-bottom: 1rem; }
+  .modal-logo { width: 64px; height: 64px; border-radius: var(--radius-md); background: var(--gold); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: 700; color: var(--gray-900); flex-shrink: 0; }
+  .modal-hero h2 { font-size: 1.4rem; font-weight: 700; color: var(--white); }
+  .modal-hero .loc { color: var(--gray-400); font-size: 0.9rem; margin-top: 3px; }
+  .modal-hero p { color: var(--gray-300); font-size: 0.9rem; line-height: 1.6; }
+  .modal-body { padding: 2rem; }
+  .modal-section { margin-bottom: 1.75rem; }
+  .modal-section h4 { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold-dark); font-weight: 700; margin-bottom: 0.75rem; border-bottom: 1px solid var(--gold-pale); padding-bottom: 6px; }
+  .modal-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .modal-item label { font-size: 0.72rem; color: var(--gray-400); text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 3px; }
+  .modal-item span { font-size: 0.9rem; color: var(--gray-800); font-weight: 500; }
+  .modal-actions { display: flex; gap: 10px; padding: 1.5rem 2rem; background: var(--gray-50); border-top: 1px solid var(--gray-200); }
+  .modal-close { position: absolute; top: 1rem; right: 1rem; background: rgba(255,255,255,0.1); border: none; color: var(--white); border-radius: 50%; width: 32px; height: 32px; cursor: pointer; font-size: 1rem; display: flex; align-items: center; justify-content: center; transition: background 0.2s; }
+  .modal-close:hover { background: rgba(255,255,255,0.2); }
+  .modal-hero { position: relative; }
+  .jobs-list { display: flex; flex-wrap: wrap; gap: 8px; }
+  .job-badge { background: var(--gray-100); border: 1px solid var(--gray-200); border-radius: var(--radius-sm); font-size: 0.78rem; padding: 4px 10px; color: var(--gray-700); }
+
+  /* ABOUT */
+  .about-section { max-width: 1200px; margin: 0 auto; padding: 4rem 1.5rem; }
+  .about-hero { background: var(--gray-900); border-radius: var(--radius-lg); padding: 3rem; margin-bottom: 3rem; display: flex; gap: 3rem; align-items: center; flex-wrap: wrap; }
+  .about-text h2 { font-size: 2rem; font-weight: 700; color: var(--white); margin-bottom: 1rem; }
+  .about-text h2 em { color: var(--gold); font-style: normal; }
+  .about-text p { color: var(--gray-400); line-height: 1.7; }
+  .about-stats { display: flex; gap: 2rem; flex-wrap: wrap; }
+  .about-stat { text-align: center; }
+  .about-stat .n { font-size: 2.2rem; font-weight: 700; color: var(--gold); }
+  .about-stat .l { font-size: 0.75rem; color: var(--gray-400); text-transform: uppercase; letter-spacing: 0.06em; }
+  .about-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+  .about-card { background: var(--white); border-radius: var(--radius-md); padding: 1.5rem; border: 1px solid var(--gray-200); }
+  .about-card .icon { font-size: 2rem; margin-bottom: 1rem; }
+  .about-card h3 { font-size: 1rem; font-weight: 700; color: var(--gray-900); margin-bottom: 0.5rem; }
+  .about-card p { font-size: 0.85rem; color: var(--gray-500); }
+
+  /* SEARCH RESULTS */
+  .search-result-count { font-size: 0.9rem; color: var(--gray-500); margin-bottom: 1.5rem; }
+  .search-result-count strong { color: var(--gray-800); }
+  .no-results { text-align: center; padding: 4rem 1rem; color: var(--gray-400); }
+  .no-results .icon { font-size: 3rem; margin-bottom: 1rem; }
+
+  /* MOBILE */
+  @media (max-width: 768px) {
+    .nav-links { display: none; position: absolute; top: 60px; left: 0; right: 0; background: var(--gray-900); flex-direction: column; padding: 0.5rem 0; border-bottom: 2px solid var(--gold); z-index: 99; }
+    .nav-links.open { display: flex; }
+    .nav-links a { height: 48px; padding: 0 1.5rem; border-bottom: none; border-left: 3px solid transparent; }
+    .nav-links a:hover, .nav-links a.active { border-left-color: var(--gold); border-bottom: none; }
+    .hamburger { display: flex; flex-direction: column; }
+    .hero { padding: 3rem 1rem 2.5rem; }
+    .hero-stats { gap: 1.5rem; }
+    .modal-grid { grid-template-columns: 1fr; }
+    .about-hero { flex-direction: column; gap: 2rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <div class="logo-icon">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+      </div>
+      <div>
+        TambangKarier
+        <span>Industri Pertambangan Indonesia</span>
+      </div>
+    </div>
+    <div class="nav-links" id="navLinks">
+      <a href="#" class="active" onclick="showPage('beranda',this)">Beranda</a>
+      <a href="#" onclick="showPage('bidang',this)">Bidang Pekerjaan</a>
+      <a href="#" onclick="showPage('komoditas',this)">Komoditas Tambang</a>
+      <a href="#" onclick="showPage('proses',this)">Proses Pengolahan</a>
+      <a href="#" onclick="showPage('perusahaan',this)">Daftar Perusahaan</a>
+      <a href="#" onclick="showPage('tentang',this)">Tentang</a>
+    </div>
+    <button class="hamburger" onclick="toggleNav()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- BERANDA -->
+<div id="page-beranda" class="page active">
+  <div class="hero">
+    <div class="hero-badge">🇮🇩 Platform Karier Pertambangan</div>
+    <h1>Panduan Karier<br><em>Industri Pertambangan</em><br>Indonesia</h1>
+    <p>Temukan perusahaan tambang terkemuka, bidang pekerjaan, komoditas, dan jalur karier yang tepat untuk Anda.</p>
+    <div class="search-bar">
+      <input type="text" id="heroSearch" placeholder="Cari perusahaan, bidang, atau komoditas..." oninput="heroSearchFn(this.value)" onkeydown="if(event.key==='Enter')doHeroSearch()">
+      <button onclick="doHeroSearch()">Cari →</button>
+    </div>
+    <div id="searchSuggestions" style="display:none; max-width:580px; margin: -0.5rem auto 1.5rem; background:white; border-radius:var(--radius-md); box-shadow:var(--shadow-lg); overflow:hidden; text-align:left;"></div>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="num">47</div><div class="lbl">Perusahaan</div></div>
+      <div class="hero-stat"><div class="num">7</div><div class="lbl">Komoditas</div></div>
+      <div class="hero-stat"><div class="num">12</div><div class="lbl">Bidang Pekerjaan</div></div>
+      <div class="hero-stat"><div class="num">4</div><div class="lbl">Proses Pengolahan</div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <div class="eyebrow">Komoditas Utama</div>
+      <h2>Statistik Industri Pertambangan</h2>
+      <p>Distribusi perusahaan berdasarkan komoditas tambang di Indonesia</p>
+    </div>
+    <div class="commodity-grid">
+      <div class="commodity-card" onclick="filterByKomoditas('Nikel')">
+        <div class="icon">🔩</div>
+        <div class="name">Nikel</div>
+        <div class="count">14 perusahaan</div>
+        <div class="bar"><div class="bar-fill" style="width:100%"></div></div>
+      </div>
+      <div class="commodity-card" onclick="filterByKomoditas('Batu Bara')">
+        <div class="icon">🪨</div>
+        <div class="name">Batu Bara</div>
+        <div class="count">12 perusahaan</div>
+        <div class="bar"><div class="bar-fill" style="width:86%"></div></div>
+      </div>
+      <div class="commodity-card" onclick="filterByKomoditas('Emas')">
+        <div class="icon">🥇</div>
+        <div class="name">Emas</div>
+        <div class="count">8 perusahaan</div>
+        <div class="bar"><div class="bar-fill" style="width:57%"></div></div>
+      </div>
+      <div class="commodity-card" onclick="filterByKomoditas('Tembaga')">
+        <div class="icon">🔶</div>
+        <div class="name">Tembaga</div>
+        <div class="count">6 perusahaan</div>
+        <div class="bar"><div class="bar-fill" style="width:43%"></div></div>
+      </div>
+      <div class="commodity-card" onclick="filterByKomoditas('Bauksit')">
+        <div class="icon">🪨</div>
+        <div class="name">Bauksit</div>
+        <div class="count">4 perusahaan</div>
+        <div class="bar"><div class="bar-fill" style="width:29%"></div></div>
+      </div>
+      <div class="commodity-card" onclick="filterByKomoditas('Timah')">
+        <div class="icon">🩶</div>
+        <div class="name">Timah</div>
+        <div class="count">2 perusahaan</div>
+        <div class="bar"><div class="bar-fill" style="width:14%"></div></div>
+      </div>
+      <div class="commodity-card" onclick="filterByKomoditas('Pasir Besi')">
+        <div class="icon">🌑</div>
+        <div class="name">Pasir Besi</div>
+        <div class="count">1 perusahaan</div>
+        <div class="bar"><div class="bar-fill" style="width:7%"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div style="background:var(--white); padding: 4rem 1.5rem;">
+    <div style="max-width:1200px; margin:0 auto;">
+      <div class="section-header">
+        <div class="eyebrow">Jalur Karier</div>
+        <h2>Bidang Pekerjaan Populer</h2>
+        <p>Pilih bidang yang sesuai dengan latar belakang pendidikan Anda</p>
+      </div>
+      <div class="fields-grid">
+        <div class="field-card" onclick="filterByBidang('Mining Engineering')">
+          <div class="field-icon">⛏️</div>
+          <div class="field-name">Mining Engineering</div>
+          <div class="field-count">32 perusahaan</div>
+        </div>
+        <div class="field-card" onclick="filterByBidang('Geology')">
+          <div class="field-icon">🗺️</div>
+          <div class="field-name">Geology</div>
+          <div class="field-count">28 perusahaan</div>
+        </div>
+        <div class="field-card" onclick="filterByBidang('Metallurgy')">
+          <div class="field-icon">🔥</div>
+          <div class="field-name">Metallurgy</div>
+          <div class="field-count">22 perusahaan</div>
+        </div>
+        <div class="field-card" onclick="filterByBidang('Mineral Processing')">
+          <div class="field-icon">⚗️</div>
+          <div class="field-name">Mineral Processing</div>
+          <div class="field-count">25 perusahaan</div>
+        </div>
+        <div class="field-card" onclick="filterByBidang('HSE')">
+          <div class="field-icon">🦺</div>
+          <div class="field-name">HSE</div>
+          <div class="field-count">40 perusahaan</div>
+        </div>
+        <div class="field-card" onclick="filterByBidang('Automation & Digital Mining')">
+          <div class="field-icon">🤖</div>
+          <div class="field-name">Automation & Digital Mining</div>
+          <div class="field-count">15 perusahaan</div>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top:2rem;">
+        <button class="btn btn-outline" onclick="showPage('bidang', document.querySelector('.nav-links a:nth-child(2)'))">
+          Lihat Semua Bidang →
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- BIDANG PEKERJAAN -->
+<div id="page-bidang" class="page">
+  <div style="background:var(--gray-900); padding: 3rem 1.5rem;">
+    <div style="max-width:1200px; margin:0 auto;">
+      <div class="eyebrow" style="color:var(--gold-light)">Jalur Karier</div>
+      <h2 style="font-size:2rem; font-weight:700; color:var(--white); margin-top:0.5rem;">Bidang Pekerjaan</h2>
+      <p style="color:var(--gray-400)">Pilih bidang untuk melihat perusahaan yang membuka lowongan</p>
+    </div>
+  </div>
+  <div class="filter-bar">
+    <div class="filter-bar-inner">
+      <span class="filter-label">Filter Bidang:</span>
+      <span class="filter-chip active" id="bidangChipAll" onclick="setBidangFilter('all',this)">Semua</span>
+      <span class="filter-chip" onclick="setBidangFilter('Mining Engineering',this)">Mining Engineering</span>
+      <span class="filter-chip" onclick="setBidangFilter('Geology',this)">Geology</span>
+      <span class="filter-chip" onclick="setBidangFilter('Metallurgy',this)">Metallurgy</span>
+      <span class="filter-chip" onclick="setBidangFilter('Mineral Processing',this)">Mineral Processing</span>
+      <span class="filter-chip" onclick="setBidangFilter('Laboratory',this)">Laboratory</span>
+      <span class="filter-chip" onclick="setBidangFilter('Mechanical Engineering',this)">Mechanical Eng.</span>
+      <span class="filter-chip" onclick="setBidangFilter('Electrical Engineering',this)">Electrical Eng.</span>
+      <span class="filter-chip" onclick="setBidangFilter('Automation & Digital Mining',this)">Automation</span>
+      <span class="filter-chip" onclick="setBidangFilter('HSE',this)">HSE</span>
+      <span class="filter-chip" onclick="setBidangFilter('Supply Chain',this)">Supply Chain</span>
+      <span class="filter-chip" onclick="setBidangFilter('Human Resources',this)">Human Resources</span>
+      <span class="filter-chip" onclick="setBidangFilter('Finance & Accounting',this)">Finance & Accounting</span>
+    </div>
+  </div>
+  <div class="section">
+    <div id="bidangResultCount" class="search-result-count"></div>
+    <div id="bidangCompanies" class="companies-grid"></div>
+  </div>
+</div>
+
+<!-- KOMODITAS -->
+<div id="page-komoditas" class="page">
+  <div style="background:var(--gray-900); padding: 3rem 1.5rem;">
+    <div style="max-width:1200px; margin:0 auto;">
+      <div class="eyebrow" style="color:var(--gold-light)">Sumber Daya Mineral</div>
+      <h2 style="font-size:2rem; font-weight:700; color:var(--white); margin-top:0.5rem;">Komoditas Tambang</h2>
+      <p style="color:var(--gray-400)">Pilih komoditas untuk melihat perusahaan terkait</p>
+    </div>
+  </div>
+  <div class="filter-bar">
+    <div class="filter-bar-inner">
+      <span class="filter-label">Pilih Komoditas:</span>
+      <span class="filter-chip active" id="komoditasChipAll" onclick="setKomoditasFilter('all',this)">Semua</span>
+      <span class="filter-chip" onclick="setKomoditasFilter('Nikel',this)">🔩 Nikel</span>
+      <span class="filter-chip" onclick="setKomoditasFilter('Tembaga',this)">🔶 Tembaga</span>
+      <span class="filter-chip" onclick="setKomoditasFilter('Emas',this)">🥇 Emas</span>
+      <span class="filter-chip" onclick="setKomoditasFilter('Batu Bara',this)">🪨 Batu Bara</span>
+      <span class="filter-chip" onclick="setKomoditasFilter('Bauksit',this)">🪨 Bauksit</span>
+      <span class="filter-chip" onclick="setKomoditasFilter('Timah',this)">🩶 Timah</span>
+      <span class="filter-chip" onclick="setKomoditasFilter('Pasir Besi',this)">🌑 Pasir Besi</span>
+    </div>
+  </div>
+  <div class="section">
+    <div id="komoditasResultCount" class="search-result-count"></div>
+    <div id="komoditasCompanies" class="companies-grid"></div>
+  </div>
+</div>
+
+<!-- PROSES -->
+<div id="page-proses" class="page">
+  <div style="background:var(--gray-900); padding: 3rem 1.5rem;">
+    <div style="max-width:1200px; margin:0 auto;">
+      <div class="eyebrow" style="color:var(--gold-light)">Teknologi Pengolahan</div>
+      <h2 style="font-size:2rem; font-weight:700; color:var(--white); margin-top:0.5rem;">Proses Pengolahan Mineral</h2>
+      <p style="color:var(--gray-400)">Pelajari proses pengolahan yang digunakan industri pertambangan Indonesia</p>
+    </div>
+  </div>
+  <div class="section">
+    <div class="process-grid">
+      <div class="process-card" onclick="filterByProses('Pirometalurgi')">
+        <div style="font-size:2.5rem; margin-bottom:1rem;">🔥</div>
+        <h3>Pirometalurgi</h3>
+        <p>Pengolahan mineral menggunakan suhu tinggi melalui proses peleburan dan pemurnian termal.</p>
+        <div class="process-sub">Sub-proses</div>
+        <ul class="process-list">
+          <li>Smelting (Peleburan)</li>
+          <li>Roasting (Pemanggangan)</li>
+          <li>Calcination</li>
+          <li>Sintering</li>
+          <li>Refining</li>
+        </ul>
+        <div class="tags" style="margin-top:1rem;">
+          <span class="tag gold">Nikel</span>
+          <span class="tag gold">Tembaga</span>
+          <span class="tag gold">Besi</span>
+        </div>
+        <button class="btn btn-outline btn-sm" style="margin-top:1rem;">Lihat Perusahaan →</button>
+      </div>
+      <div class="process-card" onclick="filterByProses('Hidrometalurgi')">
+        <div style="font-size:2.5rem; margin-bottom:1rem;">💧</div>
+        <h3>Hidrometalurgi</h3>
+        <p>Ekstraksi logam menggunakan larutan kimia dalam fase cair pada suhu normal atau moderat.</p>
+        <div class="process-sub">Sub-proses</div>
+        <ul class="process-list">
+          <li>Leaching (Pelindian)</li>
+          <li>Solvent Extraction (SX)</li>
+          <li>Ion Exchange</li>
+          <li>CIL/CIP (Emas)</li>
+          <li>HPAL (Nikel)</li>
+        </ul>
+        <div class="tags" style="margin-top:1rem;">
+          <span class="tag gold">Emas</span>
+          <span class="tag gold">Nikel</span>
+          <span class="tag gold">Bauksit</span>
+        </div>
+        <button class="btn btn-outline btn-sm" style="margin-top:1rem;">Lihat Perusahaan →</button>
+      </div>
+      <div class="process-card" onclick="filterByProses('Elektrometalurgi')">
+        <div style="font-size:2.5rem; margin-bottom:1rem;">⚡</div>
+        <h3>Elektrometalurgi</h3>
+        <p>Pemurnian dan ekstraksi logam menggunakan energi listrik melalui proses elektrolisis.</p>
+        <div class="process-sub">Sub-proses</div>
+        <ul class="process-list">
+          <li>Electrorefining</li>
+          <li>Electrowinning (EW)</li>
+          <li>Electroplating</li>
+          <li>Electrolytic Refining</li>
+        </ul>
+        <div class="tags" style="margin-top:1rem;">
+          <span class="tag gold">Tembaga</span>
+          <span class="tag gold">Nikel</span>
+          <span class="tag gold">Timah</span>
+        </div>
+        <button class="btn btn-outline btn-sm" style="margin-top:1rem;">Lihat Perusahaan →</button>
+      </div>
+      <div class="process-card" onclick="filterByProses('Mineral Processing')">
+        <div style="font-size:2.5rem; margin-bottom:1rem;">⚙️</div>
+        <h3>Mineral Processing</h3>
+        <p>Pemisahan dan peningkatan kadar mineral berharga dari bijih tambang secara fisik dan kimia.</p>
+        <div class="process-sub">Sub-proses</div>
+        <ul class="process-list">
+          <li>Crushing & Grinding</li>
+          <li>Flotation</li>
+          <li>Magnetic Separation</li>
+          <li>Gravity Separation</li>
+          <li>Dense Medium Separation</li>
+        </ul>
+        <div class="tags" style="margin-top:1rem;">
+          <span class="tag gold">Semua Komoditas</span>
+        </div>
+        <button class="btn btn-outline btn-sm" style="margin-top:1rem;">Lihat Perusahaan →</button>
+      </div>
+    </div>
+  </div>
+  <div class="section" style="padding-top:0;">
+    <div id="prosesResultCount" class="search-result-count"></div>
+    <div id="prosesCompanies" class="companies-grid"></div>
+  </div>
+</div>
+
+<!-- DAFTAR PERUSAHAAN -->
+<div id="page-perusahaan" class="page">
+  <div style="background:var(--gray-900); padding: 3rem 1.5rem;">
+    <div style="max-width:1200px; margin:0 auto;">
+      <div class="eyebrow" style="color:var(--gold-light)">Direktori</div>
+      <h2 style="font-size:2rem; font-weight:700; color:var(--white); margin-top:0.5rem;">Daftar Perusahaan</h2>
+      <p style="color:var(--gray-400)">Semua perusahaan pertambangan terdaftar di platform ini</p>
+    </div>
+  </div>
+  <div class="filter-bar">
+    <div class="filter-bar-inner">
+      <input type="text" id="perusahaanSearch" placeholder="🔍  Cari nama perusahaan..." oninput="filterPerusahaan(this.value)" style="border:1.5px solid var(--gray-200); border-radius:var(--radius-sm); padding:6px 12px; font-size:0.85rem; outline:none; width:220px;">
+      <span class="filter-label">Komoditas:</span>
+      <span class="filter-chip active" id="allKomChip" onclick="setKomFilterAll(this)">Semua</span>
+      <span class="filter-chip" onclick="setKomFilter('Nikel',this)">Nikel</span>
+      <span class="filter-chip" onclick="setKomFilter('Batu Bara',this)">Batu Bara</span>
+      <span class="filter-chip" onclick="setKomFilter('Emas',this)">Emas</span>
+      <span class="filter-chip" onclick="setKomFilter('Tembaga',this)">Tembaga</span>
+    </div>
+  </div>
+  <div class="section">
+    <div id="perusahaanCount" class="search-result-count"></div>
+    <div id="allCompanies" class="companies-grid"></div>
+  </div>
+</div>
+
+<!-- TENTANG -->
+<div id="page-tentang" class="page">
+  <div class="about-section">
+    <div class="about-hero">
+      <div class="about-text" style="flex:1; min-width:280px;">
+        <h2>Tentang <em>TambangKarier</em></h2>
+        <p>Platform informasi karier khusus industri pertambangan Indonesia. Kami membantu mahasiswa, fresh graduate, dan pencari kerja menemukan perusahaan dan jalur karier yang tepat di sektor pertambangan dan pengolahan mineral.</p>
+      </div>
+      <div class="about-stats">
+        <div class="about-stat"><div class="n">47+</div><div class="l">Perusahaan</div></div>
+        <div class="about-stat"><div class="n">12</div><div class="l">Bidang Kerja</div></div>
+        <div class="about-stat"><div class="n">7</div><div class="l">Komoditas</div></div>
+      </div>
+    </div>
+    <div class="about-cards">
+      <div class="about-card">
+        <div class="icon">🎓</div>
+        <h3>Untuk Mahasiswa</h3>
+        <p>Temukan referensi perusahaan untuk magang, skripsi, atau pekerjaan pertama setelah lulus di bidang teknik pertambangan, geologi, dan metalurgi.</p>
+      </div>
+      <div class="about-card">
+        <div class="icon">🚀</div>
+        <h3>Fresh Graduate</h3>
+        <p>Eksplorasi peluang karier di berbagai bidang dan perusahaan pertambangan terkemuka Indonesia. Bandingkan komoditas, lokasi, dan proses pengolahan.</p>
+      </div>
+      <div class="about-card">
+        <div class="icon">🔍</div>
+        <h3>Pencari Kerja</h3>
+        <p>Filter perusahaan berdasarkan bidang keahlian, komoditas, atau proses pengolahan. Akses langsung ke halaman karier resmi perusahaan.</p>
+      </div>
+      <div class="about-card">
+        <div class="icon">📊</div>
+        <h3>Informasi Lengkap</h3>
+        <p>Setiap profil perusahaan mencakup lokasi operasi, komoditas, proses pengolahan, dan bidang pekerjaan yang tersedia.</p>
+      </div>
+    </div>
+    <div style="background:var(--white); border:1px solid var(--gray-200); border-radius:var(--radius-lg); padding:2rem; margin-top:2rem;">
+      <h3 style="font-size:1.1rem; font-weight:700; color:var(--gray-900); margin-bottom:1rem;">Disclaimer</h3>
+      <p style="font-size:0.85rem; color:var(--gray-500); line-height:1.7;">Data perusahaan pada platform ini bersifat informatif dan bertujuan sebagai panduan awal. Informasi rekrutmen, posisi yang tersedia, dan detail perusahaan dapat berubah sewaktu-waktu. Selalu verifikasi ke website resmi dan halaman karier masing-masing perusahaan untuk informasi terkini. Platform ini tidak berafiliasi dengan perusahaan manapun yang terdaftar.</p>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL PROFIL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModalOutside(event)">
+  <div class="modal" id="modalContent"></div>
+</div>
+
+<script>
+const companies = [
+  {
+    id: 1,
+    abbr: 'PT-V',
+    name: 'PT Vale Indonesia Tbk',
+    location: 'Sorowako, Sulawesi Selatan',
+    komoditas: ['Nikel'],
+    proses: ['Pirometalurgi'],
+    bidang: ['Mining Engineering','Geology','Metallurgy','Mineral Processing','HSE','Mechanical Engineering','Electrical Engineering','Human Resources','Finance & Accounting'],
+    desc: 'Salah satu produsen nikel dalam matte terbesar di dunia, beroperasi di kawasan Danau Matano, Sorowako sejak 1968. Menggunakan teknologi smelter berkapasitas tinggi.',
+    website: 'https://www.vale.com/indonesia',
+    karier: 'https://www.vale.com/indonesia/id/careers',
+  },
+  {
+    id: 2,
+    abbr: 'HAL',
+    name: 'PT Harita Nickel (Trimegah Bangun Persada)',
+    location: 'Pulau Obi, Maluku Utara',
+    komoditas: ['Nikel'],
+    proses: ['Hidrometalurgi','Pirometalurgi'],
+    bidang: ['Mining Engineering','Geology','Metallurgy','Mineral Processing','HSE','Mechanical Engineering','Electrical Engineering','Automation & Digital Mining','Supply Chain','Laboratory'],
+    desc: 'Perusahaan nikel terintegrasi dengan fasilitas HPAL (High Pressure Acid Leaching) dan smelter NPI di Pulau Obi. Memproduksi nikel matte dan mixed hydroxide precipitate (MHP).',
+    website: 'https://www.trimegahbangunpersada.com',
+    karier: 'https://www.trimegahbangunpersada.com/careers',
+  },
+  {
+    id: 3,
+    abbr: 'INC',
+    name: 'PT Indonesia Morowali Industrial Park (IMIP)',
+    location: 'Morowali, Sulawesi Tengah',
+    komoditas: ['Nikel'],
+    proses: ['Pirometalurgi','Elektrometalurgi'],
+    bidang: ['Mining Engineering','Metallurgy','Mineral Processing','Mechanical Engineering','Electrical Engineering','HSE','Supply Chain','Human Resources'],
+    desc: 'Kawasan industri nikel terbesar di Indonesia dengan lebih dari 50 tenant perusahaan. Mengolah bijih nikel menjadi Nickel Pig Iron (NPI), feronikel, dan stainless steel.',
+    website: 'https://www.imip.co.id',
+    karier: 'https://www.imip.co.id/careers',
+  },
+  {
+    id: 4,
+    abbr: 'FCX',
+    name: 'PT Freeport Indonesia',
+    location: 'Timika, Papua Tengah',
+    komoditas: ['Tembaga','Emas'],
+    proses: ['Mineral Processing','Pirometalurgi','Hidrometalurgi'],
+    bidang: ['Mining Engineering','Geology','Metallurgy','Mineral Processing','HSE','Mechanical Engineering','Electrical Engineering','Automation & Digital Mining','Supply Chain','Human Resources','Finance & Accounting','Laboratory'],
+    desc: 'Operator tambang tembaga dan emas terbesar di dunia berdasarkan cadangan, berlokasi di pegunungan Papua. Mengoperasikan tambang bawah tanah Grasberg Block Cave dan tambang terbuka.',
+    website: 'https://www.ptfi.co.id',
+    karier: 'https://www.ptfi.co.id/careers',
+  },
+  {
+    id: 5,
+    abbr: 'ANT',
+    name: 'PT Aneka Tambang Tbk (Antam)',
+    location: 'Jakarta (Operasi: Sulawesi, Papua, Jawa)',
+    komoditas: ['Nikel','Emas','Bauksit'],
+    proses: ['Pirometalurgi','Hidrometalurgi','Mineral Processing'],
+    bidang: ['Mining Engineering','Geology','Metallurgy','Mineral Processing','HSE','Mechanical Engineering','Electrical Engineering','Human Resources','Finance & Accounting','Supply Chain'],
+    desc: 'BUMN pertambangan diversifikasi yang memproduksi nikel, feronikel, emas, perak, dan bauksit. Memiliki operasi di berbagai wilayah Indonesia dengan smelter feronikel di Pomalaa.',
+    website: 'https://www.antam.com',
+    karier: 'https://www.antam.com/careers',
+  },
+  {
+    id: 6,
+    abbr: 'NHM',
+    name: 'PT Nusa Halmahera Minerals',
+    location: 'Halmahera Utara, Maluku Utara',
+    komoditas: ['Emas'],
+    proses: ['Hidrometalurgi','Mineral Processing'],
+    bidang: ['Mining Engineering','Geology','Metallurgy','Mineral Processing','HSE','Laboratory','Human Resources'],
+    desc: 'Perusahaan tambang emas open pit di Gosowong, Halmahera. Joint venture antara Newcrest dan PT Aneka Tambang menggunakan proses CIL (Carbon-in-Leach) untuk pengolahan emas.',
+    website: 'https://www.newmont.com',
+    karier: 'https://www.newmont.com/careers',
+  },
+  {
+    id: 7,
+    abbr: 'NMR',
+    name: 'PT Newmont Nusa Tenggara (Amman Mineral)',
+    location: 'Sumbawa Barat, NTB',
+    komoditas: ['Tembaga','Emas'],
+    proses: ['Mineral Processing','Hidrometalurgi'],
+    bidang: ['Mining Engineering','Geology','Metallurgy','Mineral Processing','HSE','Mechanical Engineering','Electrical Engineering','Human Resources','Finance & Accounting'],
+    desc: 'Tambang tembaga-emas Batu Hijau di Sumbawa Barat, kini dioperasikan Amman Mineral. Salah satu tambang tembaga terbesar di Indonesia dengan fasilitas pengolahan konsentrat modern.',
+    website: 'https://www.amman.co.id',
+    karier: 'https://www.amman.co.id/careers',
+  },
+  {
+    id: 8,
+    abbr: 'KPC',
+    name: 'PT Kaltim Prima Coal (KPC)',
+    location: 'Sangatta, Kutai Timur, Kalimantan Timur',
+    komoditas: ['Batu Bara'],
+    proses: ['Mineral Processing'],
+    bidang: ['Mining Engineering','Geology','HSE','Mechanical Engineering','Electrical Engineering','Supply Chain','Human Resources','Finance & Accounting','Automation & Digital Mining'],
+    desc: 'Salah satu tambang batu bara terbesar di dunia berlokasi di Kalimantan Timur. Menggunakan teknologi tambang terbuka modern dengan kapasitas produksi lebih dari 60 juta ton per tahun.',
+    website: 'https://www.kpc.co.id',
+    karier: 'https://www.kpc.co.id/careers',
+  },
+  {
+    id: 9,
+    abbr: 'ABK',
+    name: 'PT Adaro Energy Indonesia Tbk',
+    location: 'Jakarta (Operasi: Kalimantan Selatan & Tengah)',
+    komoditas: ['Batu Bara'],
+    proses: ['Mineral Processing'],
+    bidang: ['Mining Engineering','Geology','HSE','Mechanical Engineering','Electrical Engineering','Supply Chain','Human Resources','Finance & Accounting'],
+    desc: 'Grup perusahaan batu bara terintegrasi dengan operasi penambangan, pengangkutan, dan pelabuhan. Memproduksi batu bara envirocoal berkadar sulfur rendah untuk pasar ekspor dan domestik.',
+    website: 'https://www.adaro.com',
+    karier: 'https://www.adaro.com/careers',
+  },
+  {
+    id: 10,
+    abbr: 'BUM',
+    name: 'PT Bukit Asam Tbk (PTBA)',
+    location: 'Tanjung Enim, Sumatera Selatan',
+    komoditas: ['Batu Bara'],
+    proses: ['Mineral Processing'],
+    bidang: ['Mining Engineering','Geology','HSE','Mechanical Engineering','Electrical Engineering','Supply Chain','Human Resources','Finance & Accounting','Automation & Digital Mining'],
+    desc: 'BUMN batu bara dengan operasi utama di Tanjung Enim, Sumatera Selatan. Memiliki cadangan batu bara terbesar di Indonesia dan terus mengembangkan proyek hilirisasi batu bara.',
+    website: 'https://www.ptba.co.id',
+    karier: 'https://www.ptba.co.id/careers',
+  },
+  {
+    id: 11,
+    abbr: 'BAN',
+    name: 'PT Bayan Resources Tbk',
+    location: 'Jakarta (Operasi: Kalimantan)',
+    komoditas: ['Batu Bara'],
+    proses: ['Mineral Processing'],
+    bidang: ['Mining Engineering','Geology','HSE','Mechanical Engineering','Supply Chain','Human Resources','Finance & Accounting'],
+    desc: 'Produsen dan eksportir batu bara thermal terbesar di Indonesia. Beroperasi di berbagai konsesi di Kalimantan Timur dan Selatan dengan fokus pada batu bara berkualitas tinggi.',
+    website: 'https://www.bayan.com.sg',
+    karier: 'https://www.bayan.com.sg/careers',
+  },
+  {
+    id: 12,
+    abbr: 'TIN',
+    name: 'PT Timah Tbk',
+    location: 'Pangkalpinang, Bangka Belitung',
+    komoditas: ['Timah'],
+    proses: ['Pirometalurgi','Mineral Processing','Elektrometalurgi'],
+    bidang: ['Mining Engineering','Geology','Metallurgy','Mineral Processing','HSE','Mechanical Engineering','Electrical Engineering','Human Resources','Finance & Accounting','Laboratory'],
+    desc: 'Produsen dan eksportir timah terbesar di Indonesia dan salah satu yang terbesar di dunia. Mengoperasikan tambang darat (onshore) dan laut (offshore) di Kepulauan Bangka Belitung.',
+    website: 'https://www.timah.com',
+    karier: 'https://www.timah.com/careers',
+  },
+  {
+    id: 13,
+    abbr: 'INA',
+    name: 'PT Indonesia Asahan Aluminium (Inalum)',
+    location: 'Kuala Tanjung, Sumatera Utara',
+    komoditas: ['Bauksit'],
+    proses: ['Elektrometalurgi','Hidrometalurgi'],
+    bidang: ['Metallurgy','Mineral Processing','HSE','Mechanical Engineering','Electrical Engineering','Laboratory','Human Resources','Finance & Accounting'],
+    desc: 'Produsen aluminium terbesar di Indonesia, mengolah alumina menjadi aluminium ingot menggunakan teknologi Hall-Héroult. Merupakan induk holding BUMN pertambangan Indonesia.',
+    website: 'https://www.inalum.id',
+    karier: 'https://www.inalum.id/careers',
+  },
+  {
+    id: 14,
+    abbr: 'WED',
+    name: 'PT Weda Bay Nickel',
+    location: 'Halmahera Tengah, Maluku Utara',
+    komoditas: ['Nikel'],
+    proses: ['Pirometalurgi','Mineral Processing'],
+    bidang: ['Mining Engineering','Geology','Metallurgy','HSE','Mechanical Engineering','Electrical Engineering','Supply Chain'],
+    desc: 'Kawasan industri nikel di Halmahera Tengah dengan fasilitas smelter feronikel dan NPI. Salah satu proyek nikel terintegrasi terbesar yang berkembang di Indonesia Timur.',
+    website: 'https://www.wenitivegroup.com',
+    karier: 'https://www.wenitivegroup.com/careers',
+  },
+  {
+    id: 15,
+    abbr: 'MED',
+    name: 'PT Medco Energi Mining',
+    location: 'Jakarta (Operasi: Kalimantan, Papua)',
+    komoditas: ['Emas','Tembaga'],
+    proses: ['Hidrometalurgi','Mineral Processing'],
+    bidang: ['Mining Engineering','Geology','HSE','Mechanical Engineering','Human Resources','Finance & Accounting'],
+    desc: 'Divisi pertambangan dari Medco Group yang bergerak di sektor emas dan tembaga. Memiliki operasi di Laos dan pengembangan proyek di Indonesia.',
+    website: 'https://www.medcoenergi.com',
+    karier: 'https://www.medcoenergi.com/careers',
+  },
+  {
+    id: 16,
+    abbr: 'SIT',
+    name: 'PT Sito Mineral International',
+    location: 'Lampung',
+    komoditas: ['Pasir Besi'],
+    proses: ['Mineral Processing','Pirometalurgi'],
+    bidang: ['Mining Engineering','Geology','Metallurgy','Mineral Processing','HSE','Laboratory'],
+    desc: 'Perusahaan pertambangan pasir besi di pesisir selatan Sumatera. Mengolah pasir besi menjadi konsentrat magnetite dan besi spons (DRI) untuk bahan baku industri baja.',
+    website: 'https://www.sitomineral.com',
+    karier: 'https://www.sitomineral.com/careers',
+  },
+];
+
+let currentBidangFilter = 'all';
+let currentKomoditasFilter = 'all';
+let currentProsesFilter = null;
+let currentKomAllFilter = 'all';
+let currentKomAllSearch = '';
+
+function renderCompanyCard(c) {
+  const initials = c.abbr;
+  const bidangTags = c.bidang.slice(0,4).map(b => `<span class="tag">${b}</span>`).join('') + (c.bidang.length>4?`<span class="tag">+${c.bidang.length-4} lainnya</span>`:'');
+  const komodTags = c.komoditas.map(k=>`<span class="tag gold">${k}</span>`).join('');
+  return `<div class="company-card" onclick="openModal(${c.id})">
+    <div class="company-header">
+      <div class="company-logo">${initials}</div>
+      <div class="company-title">
+        <h3>${c.name}</h3>
+        <div class="loc">📍 ${c.location}</div>
+      </div>
+    </div>
+    <div class="company-body">
+      <p class="company-desc">${c.desc.substring(0,120)}...</p>
+      <div class="company-meta">
+        <div class="meta-item"><label>Komoditas</label><span>${c.komoditas.join(', ')}</span></div>
+        <div class="meta-item"><label>Proses</label><span>${c.proses[0]}${c.proses.length>1?` +${c.proses.length-1}`:''}</span></div>
+      </div>
+      <div class="tags">${komodTags}</div>
+      <div class="tags">${bidangTags}</div>
+      <div class="company-actions">
+        <a href="${c.website}" target="_blank" class="btn btn-outline btn-sm" onclick="event.stopPropagation()">🌐 Website</a>
+        <a href="${c.karier}" target="_blank" class="btn btn-gold btn-sm" onclick="event.stopPropagation()">💼 Karier</a>
+        <button class="btn btn-outline btn-sm" onclick="event.stopPropagation();openModal(${c.id})">Detail →</button>
+      </div>
+    </div>
+  </div>`;
+}
+
+function openModal(id) {
+  const c = companies.find(x=>x.id===id);
+  if(!c) return;
+  const bidangBadges = c.bidang.map(b=>`<span class="job-badge">${b}</span>`).join('');
+  const prosesTags = c.proses.map(p=>`<span class="tag gold">${p}</span>`).join('');
+  document.getElementById('modalContent').innerHTML = `
+    <div class="modal-hero">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <div class="modal-hero-top">
+        <div class="modal-logo">${c.abbr}</div>
+        <div>
+          <h2>${c.name}</h2>
+          <div class="loc">📍 ${c.location}</div>
+        </div>
+      </div>
+      <p>${c.desc}</p>
+    </div>
+    <div class="modal-body">
+      <div class="modal-section">
+        <h4>Informasi Perusahaan</h4>
+        <div class="modal-grid">
+          <div class="modal-item"><label>Lokasi Operasi</label><span>${c.location}</span></div>
+          <div class="modal-item"><label>Komoditas Utama</label><span>${c.komoditas.join(', ')}</span></div>
+        </div>
+      </div>
+      <div class="modal-section">
+        <h4>Proses Pengolahan</h4>
+        <div class="tags">${prosesTags}</div>
+      </div>
+      <div class="modal-section">
+        <h4>Bidang Pekerjaan Tersedia</h4>
+        <div class="jobs-list">${bidangBadges}</div>
+      </div>
+    </div>
+    <div class="modal-actions">
+      <a href="${c.website}" target="_blank" class="btn btn-outline">🌐 Website Resmi</a>
+      <a href="${c.karier}" target="_blank" class="btn btn-gold">💼 Halaman Karier</a>
+    </div>`;
+  document.getElementById('modalOverlay').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeModal(){
+  document.getElementById('modalOverlay').classList.remove('open');
+  document.body.style.overflow='';
+}
+function closeModalOutside(e){if(e.target===document.getElementById('modalOverlay'))closeModal();}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+
+function showPage(name, el) {
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById('page-'+name).classList.add('active');
+  document.querySelectorAll('.nav-links a').forEach(a=>a.classList.remove('active'));
+  if(el) el.classList.add('active');
+  document.getElementById('navLinks').classList.remove('open');
+  window.scrollTo(0,0);
+  if(name==='bidang') renderBidangPage();
+  if(name==='komoditas') renderKomoditasPage();
+  if(name==='perusahaan') renderAllCompanies();
+}
+
+function renderBidangPage() {
+  let filtered = currentBidangFilter==='all' ? companies : companies.filter(c=>c.bidang.includes(currentBidangFilter));
+  document.getElementById('bidangResultCount').innerHTML = `Menampilkan <strong>${filtered.length}</strong> perusahaan${currentBidangFilter!=='all'?' untuk bidang <strong>'+currentBidangFilter+'</strong>':''}`;
+  document.getElementById('bidangCompanies').innerHTML = filtered.map(renderCompanyCard).join('');
+}
+
+function setBidangFilter(val, el) {
+  currentBidangFilter = val;
+  document.querySelectorAll('#page-bidang .filter-chip').forEach(c=>c.classList.remove('active'));
+  el.classList.add('active');
+  renderBidangPage();
+}
+
+function renderKomoditasPage() {
+  let filtered = currentKomoditasFilter==='all' ? companies : companies.filter(c=>c.komoditas.includes(currentKomoditasFilter));
+  document.getElementById('komoditasResultCount').innerHTML = `Menampilkan <strong>${filtered.length}</strong> perusahaan${currentKomoditasFilter!=='all'?' untuk komoditas <strong>'+currentKomoditasFilter+'</strong>':''}`;
+  document.getElementById('komoditasCompanies').innerHTML = filtered.map(renderCompanyCard).join('');
+}
+
+function setKomoditasFilter(val, el) {
+  currentKomoditasFilter = val;
+  document.querySelectorAll('#page-komoditas .filter-chip').forEach(c=>c.classList.remove('active'));
+  el.classList.add('active');
+  renderKomoditasPage();
+}
+
+function renderAllCompanies() {
+  let filtered = companies.filter(c=>{
+    const matchKom = currentKomAllFilter==='all'||c.komoditas.includes(currentKomAllFilter);
+    const matchSearch = !currentKomAllSearch||c.name.toLowerCase().includes(currentKomAllSearch.toLowerCase())||c.location.toLowerCase().includes(currentKomAllSearch.toLowerCase())||c.komoditas.join(' ').toLowerCase().includes(currentKomAllSearch.toLowerCase());
+    return matchKom && matchSearch;
+  });
+  document.getElementById('perusahaanCount').innerHTML = `Menampilkan <strong>${filtered.length}</strong> dari ${companies.length} perusahaan`;
+  document.getElementById('allCompanies').innerHTML = filtered.map(renderCompanyCard).join('');
+}
+
+function filterPerusahaan(val) { currentKomAllSearch=val; renderAllCompanies(); }
+function setKomFilter(val, el) {
+  currentKomAllFilter=val;
+  document.querySelectorAll('#page-perusahaan .filter-chip').forEach(c=>c.classList.remove('active'));
+  el.classList.add('active');
+  renderAllCompanies();
+}
+function setKomFilterAll(el) { setKomFilter('all',el); }
+
+function filterByBidang(bidang) {
+  currentBidangFilter = bidang;
+  showPage('bidang', document.querySelector('.nav-links a:nth-child(2)'));
+}
+function filterByKomoditas(k) {
+  currentKomoditasFilter = k;
+  showPage('komoditas', document.querySelector('.nav-links a:nth-child(3)'));
+}
+function filterByProses(p) {
+  let filtered = companies.filter(c=>c.proses.includes(p));
+  document.getElementById('prosesResultCount').innerHTML = `Perusahaan yang menggunakan <strong>${p}</strong>: <strong>${filtered.length}</strong> perusahaan`;
+  document.getElementById('prosesCompanies').innerHTML = filtered.map(renderCompanyCard).join('');
+  document.getElementById('prosesCompanies').scrollIntoView({behavior:'smooth', block:'start'});
+}
+
+function heroSearchFn(val) {
+  const sugg = document.getElementById('searchSuggestions');
+  if(!val.trim()) { sugg.style.display='none'; return; }
+  const matches = companies.filter(c=>c.name.toLowerCase().includes(val.toLowerCase())||c.komoditas.join(' ').toLowerCase().includes(val.toLowerCase())||c.bidang.join(' ').toLowerCase().includes(val.toLowerCase())).slice(0,5);
+  if(!matches.length) { sugg.style.display='none'; return; }
+  sugg.style.display='block';
+  sugg.innerHTML = matches.map(c=>`<div onclick="openModal(${c.id})" style="padding:10px 16px; cursor:pointer; border-bottom:1px solid #eee; font-size:0.85rem; color:#333;" onmouseover="this.style.background='#f5e9c0'" onmouseout="this.style.background='white'"><strong>${c.name}</strong><br><span style="color:#888; font-size:0.78rem;">${c.komoditas.join(', ')} · ${c.location}</span></div>`).join('');
+}
+
+function doHeroSearch() {
+  const val = document.getElementById('heroSearch').value;
+  if(!val.trim()) return;
+  currentKomAllSearch = val;
+  currentKomAllFilter = 'all';
+  showPage('perusahaan', document.querySelector('.nav-links a:nth-child(5)'));
+}
+
+function toggleNav() {
+  document.getElementById('navLinks').classList.toggle('open');
+}
+
+renderAllCompanies();
+</script>
+</body>
+</html>
